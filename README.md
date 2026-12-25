@@ -118,9 +118,9 @@ Isi tabel ini sesuai pekerjaan nyata setiap anggota kelompok sebelum dikumpulkan
 | Anggota | NIM | Kontribusi | Persentase |
 |---|---|---|---:|
 | Faisal Asmar Khandi | 25210052 | [isi kontribusi nyata] | [isi]% |
-| [Nama anggota 2] | [NIM] | [isi kontribusi nyata] | [isi]% |
-| [Nama anggota 3] | [NIM] | [isi kontribusi nyata] | [isi]% |
-| [Nama anggota 4, jika ada] | [NIM] | [isi kontribusi nyata] | [isi]% |
+| [Mirza Saputra] | 25210071 | [isi kontribusi nyata] | [isi]% |
+| [Cut Lidya Safira] | 25210049 | [isi kontribusi nyata] | [isi]% |
+
 
 ## Informasi proyek
 
